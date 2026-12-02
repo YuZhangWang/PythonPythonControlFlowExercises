@@ -30,7 +30,7 @@
 | 原始目录 | `Python/18PythonControlFlowExercises` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonPythonControlFlowExercises`](https://github.com/YuZhangWang/PythonPythonControlFlowExercises) |
-| 配套博客 | [Python Control Flow Exercises](https://yuzhang.wang/project-python-python-control-flow-exercises/) |
+| 配套博客 | [Python Control Flow Exercises](https://yuzhang.wang/309-python-python-control-flow-exercises/) |
 
 ## 目录结构
 
@@ -139,7 +139,7 @@ CountDifferentCharacters()
 
 ## 相关文章
 
-- 博客文章：[Python Control Flow Exercises](https://yuzhang.wang/project-python-python-control-flow-exercises/)
+- 博客文章：[Python Control Flow Exercises](https://yuzhang.wang/309-python-python-control-flow-exercises/)
 - GitHub 仓库：[PythonPythonControlFlowExercises](https://github.com/YuZhangWang/PythonPythonControlFlowExercises)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
